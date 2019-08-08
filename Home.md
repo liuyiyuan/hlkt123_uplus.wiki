@@ -11,7 +11,7 @@ _鸿鹄的名字- 刘义圆_
 **这是一行加粗的文字**
 
 我们一起学习一下微脉价值观的拓扑图
-![微脉价值观图](https://github.com/liuyiyuan/hlkt123_uplus/blob/master/Uplus/%E4%BB%B7%E5%80%BC%E8%A7%82.png)
+![微脉价值观图](https://github.com/liuyiyuan/hlkt123_uplus/blob/master/Uplus/wiki demo.png)
 
 ```` 
 here is an code lines
